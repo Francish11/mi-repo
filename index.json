@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "name": "Mi Repo",
+  "description": "Mi repositorio para tico",
+  "packages": [
+    {
+      "id": "mi-paquete",
+      "name": "Mi Paquete",
+      "category": "game",
+      "tags": ["psx"],
+      "version": "1.0.0",
+      "author": "Yo",
+      "tagline": "Descripción corta",
+      "type": "zip",
+      "install": "tico/roms/psx",
+      "extract_to_folder": true,
+      "url": "https://archive.org/download/chd_psx_eur"
+    }
+  ]
+}
