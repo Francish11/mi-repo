@@ -1,0 +1,17 @@
+{
+  "sources": [
+    { "label": "gba roms", "id": "tsf-2002-gba-roms-collection", "target": "gba", "enabled": true, "downloadBase": "https://archive.org/download/tsf-2002-gba-roms-collection" },
+    { "label": "nes roms", "id": "3DBlockAsiaHwangShinweiUnl", "target": "nes", "enabled": true, "downloadBase": "https://archive.org/download/3DBlockAsiaHwangShinweiUnl" },
+    { "label": "snes roms", "id": "roms-snes-smc-3126-jogosj", "target": "snes", "enabled": true, "downloadBase": "https://archive.org/download/roms-snes-smc-3126-jogosj" },
+    { "label": "wii roms", "id": "redumpwiipalrvz", "target": "wii", "enabled": true, "downloadBase": "https://archive.org/download/redumpwiipalrvz" },
+    { "label": "Gamecube roms", "id": "gamecube-roms-backup", "target": "gc", "enabled": true, "downloadBase": "https://archive.org/download/gamecube-roms-backup" },
+    { "label": "genesis/megadrive ", "id": "megadrive-03.01.2021", "target": "genesis", "enabled": true, "downloadBase": "https://archive.org/download/megadrive-03.01.2021" },
+    { "label": "master-system roms", "id": "master_system", "target": "master-system", "enabled": true, "downloadBase": "https://archive.org/download/master_system" },
+    { "label": "game-gear roms", "id": "sega-game-gear-roms-usa", "target": "game-gear", "enabled": true, "downloadBase": "https://archive.org/download/sega-game-gear-roms-usa" },
+    { "label": "psp roms", "id": "PSP_EU_Arquivista", "target": "psp", "enabled": true, "downloadBase": "https://archive.org/download/PSP_EU_Arquivista" },
+    { "label": "psx roms", "id": "chd_psx_eur", "target": "psx", "enabled": true, "downloadBase": "https://archive.org/download/chd_psx_eur" },
+    { "label": "sega saturn roms", "id": "sega-saturn-usa-rom-set", "target": "saturn", "enabled": true, "downloadBase": "https://archive.org/download/sega-saturn-usa-rom-set" },
+    { "label": "3ds roms", "id": "3ds-decrypted-roms321com", "target": "gc", "enabled": true, "downloadBase": "https://archive.org/download/3ds-decrypted-roms321com/all" }
+  ],
+  "supportedTargets": ["dc", "gb", "gbc", "gc", "gba", "game-gear", "genesis", "master-system", "nes", "psx", "psp", "saturn", "sega-cd", "snes", "wii"]
+}
